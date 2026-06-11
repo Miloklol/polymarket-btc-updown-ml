@@ -1,0 +1,242 @@
+[
+  {
+    "day_of_week": 0,
+    "hour_utc": 14,
+    "rev_rate": 0.254,
+    "n_markets": 63
+  },
+  {
+    "day_of_week": 5,
+    "hour_utc": 0,
+    "rev_rate": 0.25,
+    "n_markets": 60
+  },
+  {
+    "day_of_week": 6,
+    "hour_utc": 6,
+    "rev_rate": 0.2167,
+    "n_markets": 60
+  },
+  {
+    "day_of_week": 5,
+    "hour_utc": 12,
+    "rev_rate": 0.2167,
+    "n_markets": 60
+  },
+  {
+    "day_of_week": 1,
+    "hour_utc": 14,
+    "rev_rate": 0.2131,
+    "n_markets": 61
+  },
+  {
+    "day_of_week": 5,
+    "hour_utc": 8,
+    "rev_rate": 0.2105,
+    "n_markets": 57
+  },
+  {
+    "day_of_week": 3,
+    "hour_utc": 22,
+    "rev_rate": 0.2063,
+    "n_markets": 63
+  },
+  {
+    "day_of_week": 3,
+    "hour_utc": 3,
+    "rev_rate": 0.2031,
+    "n_markets": 64
+  },
+  {
+    "day_of_week": 2,
+    "hour_utc": 21,
+    "rev_rate": 0.2031,
+    "n_markets": 64
+  },
+  {
+    "day_of_week": 2,
+    "hour_utc": 5,
+    "rev_rate": 0.2031,
+    "n_markets": 64
+  },
+  {
+    "day_of_week": 4,
+    "hour_utc": 22,
+    "rev_rate": 0.2,
+    "n_markets": 60
+  },
+  {
+    "day_of_week": 5,
+    "hour_utc": 4,
+    "rev_rate": 0.2,
+    "n_markets": 60
+  },
+  {
+    "day_of_week": 1,
+    "hour_utc": 16,
+    "rev_rate": 0.1967,
+    "n_markets": 61
+  },
+  {
+    "day_of_week": 4,
+    "hour_utc": 20,
+    "rev_rate": 0.1935,
+    "n_markets": 62
+  },
+  {
+    "day_of_week": 2,
+    "hour_utc": 10,
+    "rev_rate": 0.1875,
+    "n_markets": 64
+  },
+  {
+    "day_of_week": 3,
+    "hour_utc": 2,
+    "rev_rate": 0.1875,
+    "n_markets": 64
+  },
+  {
+    "day_of_week": 3,
+    "hour_utc": 5,
+    "rev_rate": 0.1875,
+    "n_markets": 64
+  },
+  {
+    "day_of_week": 1,
+    "hour_utc": 4,
+    "rev_rate": 0.1875,
+    "n_markets": 64
+  },
+  {
+    "day_of_week": 1,
+    "hour_utc": 8,
+    "rev_rate": 0.1875,
+    "n_markets": 64
+  },
+  {
+    "day_of_week": 0,
+    "hour_utc": 6,
+    "rev_rate": 0.1875,
+    "n_markets": 64
+  },
+  {
+    "day_of_week": 0,
+    "hour_utc": 4,
+    "rev_rate": 0.1875,
+    "n_markets": 64
+  },
+  {
+    "day_of_week": 3,
+    "hour_utc": 0,
+    "rev_rate": 0.1875,
+    "n_markets": 64
+  },
+  {
+    "day_of_week": 5,
+    "hour_utc": 20,
+    "rev_rate": 0.1833,
+    "n_markets": 60
+  },
+  {
+    "day_of_week": 6,
+    "hour_utc": 2,
+    "rev_rate": 0.1833,
+    "n_markets": 60
+  },
+  {
+    "day_of_week": 5,
+    "hour_utc": 13,
+    "rev_rate": 0.1833,
+    "n_markets": 60
+  },
+  {
+    "day_of_week": 4,
+    "hour_utc": 9,
+    "rev_rate": 0.1786,
+    "n_markets": 56
+  },
+  {
+    "day_of_week": 1,
+    "hour_utc": 5,
+    "rev_rate": 0.1746,
+    "n_markets": 63
+  },
+  {
+    "day_of_week": 3,
+    "hour_utc": 4,
+    "rev_rate": 0.1719,
+    "n_markets": 64
+  },
+  {
+    "day_of_week": 2,
+    "hour_utc": 14,
+    "rev_rate": 0.1719,
+    "n_markets": 64
+  },
+  {
+    "day_of_week": 4,
+    "hour_utc": 0,
+    "rev_rate": 0.1719,
+    "n_markets": 64
+  },
+  {
+    "day_of_week": 4,
+    "hour_utc": 14,
+    "rev_rate": 0.1719,
+    "n_markets": 64
+  },
+  {
+    "day_of_week": 4,
+    "hour_utc": 13,
+    "rev_rate": 0.1719,
+    "n_markets": 64
+  },
+  {
+    "day_of_week": 4,
+    "hour_utc": 10,
+    "rev_rate": 0.1719,
+    "n_markets": 64
+  },
+  {
+    "day_of_week": 0,
+    "hour_utc": 7,
+    "rev_rate": 0.1719,
+    "n_markets": 64
+  },
+  {
+    "day_of_week": 6,
+    "hour_utc": 18,
+    "rev_rate": 0.1719,
+    "n_markets": 64
+  },
+  {
+    "day_of_week": 2,
+    "hour_utc": 22,
+    "rev_rate": 0.1719,
+    "n_markets": 64
+  },
+  {
+    "day_of_week": 4,
+    "hour_utc": 23,
+    "rev_rate": 0.1667,
+    "n_markets": 60
+  },
+  {
+    "day_of_week": 6,
+    "hour_utc": 8,
+    "rev_rate": 0.1667,
+    "n_markets": 60
+  },
+  {
+    "day_of_week": 5,
+    "hour_utc": 11,
+    "rev_rate": 0.1667,
+    "n_markets": 60
+  },
+  {
+    "day_of_week": 6,
+    "hour_utc": 10,
+    "rev_rate": 0.1667,
+    "n_markets": 60
+  }
+]

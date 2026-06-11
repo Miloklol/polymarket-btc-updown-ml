@@ -1,0 +1,19 @@
+[Unit]
+Description=BTC Strategy Predictor (Actual OB — fresh orderbook via HTTP)
+After=network.target postgresql.service btc-orderbook-poller.service
+Requires=btc-orderbook-poller.service
+
+[Service]
+Type=simple
+WorkingDirectory=/opt/btc_strategy/code
+ExecStart=/opt/btc_strategy/venv/bin/python services/predictor/predict_live_actual_ob.py
+Restart=always
+RestartSec=5
+EnvironmentFile=/opt/btc_strategy/.env
+
+StandardOutput=journal
+StandardError=journal
+SyslogIdentifier=btc-predictor-actual-ob
+
+[Install]
+WantedBy=multi-user.target

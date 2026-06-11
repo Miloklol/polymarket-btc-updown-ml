@@ -1,0 +1,20 @@
+# Secrets
+.env
+*.env
+!.env.example
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Node / Bun
+node_modules/
+
+# Logs / temp
+*.log
+nohup.out
+
+# OS
+.DS_Store

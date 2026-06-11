@@ -1,0 +1,18 @@
+[Unit]
+Description=BTC Strategy Predictor
+After=network.target postgresql.service
+
+[Service]
+Type=simple
+WorkingDirectory=/opt/btc_strategy/code
+ExecStart=/opt/btc_strategy/venv/bin/python services/predictor/predict_live.py
+Restart=always
+RestartSec=5
+EnvironmentFile=/opt/btc_strategy/.env
+
+StandardOutput=journal
+StandardError=journal
+SyslogIdentifier=btc-predictor
+
+[Install]
+WantedBy=multi-user.target

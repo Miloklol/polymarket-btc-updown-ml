@@ -1,0 +1,18 @@
+[Unit]
+Description=BTC Strategy Position Settler
+After=network.target postgresql.service
+
+[Service]
+Type=simple
+WorkingDirectory=/opt/btc_strategy/code
+ExecStart=/root/.bun/bin/bun run services/position-settler/index.ts
+Restart=always
+RestartSec=5
+EnvironmentFile=/opt/btc_strategy/.env
+
+StandardOutput=journal
+StandardError=journal
+SyslogIdentifier=btc-position-settler
+
+[Install]
+WantedBy=multi-user.target

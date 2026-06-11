@@ -1,0 +1,18 @@
+export const POLYMARKET_5M_INTERVAL_MS = 300_000;
+export const POLYMARKET_5M_INTERVAL_SEC = POLYMARKET_5M_INTERVAL_MS / 1000;
+export const POLYMARKET_15M_INTERVAL_MS = 900_000;
+export const POLYMARKET_15M_INTERVAL_SEC = POLYMARKET_15M_INTERVAL_MS / 1000;
+export const ORDERBOOK_POLL_INTERVAL_MS = 1_000;
+export const ORDERBOOK_CAPTURE_DEADLINE_MS = 100;
+export const SNAPSHOT_DELAY_MS = 30;
+export const BINANCE_POLL_INTERVAL_MS = 50;
+export const BINANCE_RETENTION_MS = 21_600_000;
+// HOT PATH: фастполлинг предсказаний из predictions (avg wait = INTERVAL/2 = 25ms)
+export const ORDER_CREATOR_HOT_POLL_MS = 50;
+// COLD PATH: периодические задачи
+export const ORDER_CREATOR_HEARTBEAT_INTERVAL_MS = 30_000;
+export const ORDER_CREATOR_SYNC_PENDING_INTERVAL_MS = 1_000;
+export const ORDER_CREATOR_EXPIRE_STALE_INTERVAL_MS = 1_000;
+// Legacy (оставлено для совместимости)
+export const ORDER_CREATOR_INTERVAL_MS = 250;
+export const BALANCE_POLL_INTERVAL_MS = 5000;
